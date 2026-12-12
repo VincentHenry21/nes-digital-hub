@@ -154,6 +154,25 @@
       ]
     },
     {
+      "id": "canva-education",
+      "name": "Canva Education",
+      "category": "Apps",
+      "accent": "from-cyan-400 to-violet-600",
+      "badgeBg": "bg-cyan-500/15 text-cyan-600 border-cyan-500/30",
+      "iconType": "app",
+      "active": true,
+      "promo": false,
+      "descEn": "Canva Education lifetime access. Design anything with premium tools.",
+      "descMm": "Canva Education ဖြင့် ဒီဇိုင်းများ ဖန်တီးပါ။ တစ်သက်တာ အသုံးပြုနိုင်ပါသည်။",
+      "selectedPlanIndex": 0,
+      "plans": [
+        {
+          "label": "Life Time",
+          "price": "28,500 MMK"
+        }
+      ]
+    },
+    {
       "id": "telegram-premium",
       "name": "Telegram Premium",
       "category": "Apps",
@@ -301,6 +320,25 @@
         {
           "label": "50 USD",
           "price": ""
+        }
+      ]
+    },
+    {
+      "id": "fortnite-crew",
+      "name": "Fortnite Crew",
+      "category": "Gaming",
+      "accent": "from-violet-500 to-indigo-700",
+      "badgeBg": "bg-violet-500/15 text-violet-400 border-violet-500/30",
+      "iconType": "game",
+      "active": true,
+      "promo": false,
+      "descEn": "Fortnite Crew monthly subscription: Battle Pass, 1,000 V-Bucks every month, and the exclusive monthly Crew Pack.",
+      "descMm": "Fortnite Crew လစဉ် စာရင်းသွင်းခြင်း။ Battle Pass, လစဉ် V-Bucks 1,000 နှင့် Crew Pack များ။",
+      "selectedPlanIndex": 0,
+      "plans": [
+        {
+          "label": "1 Month",
+          "price": "39,000 MMK"
         }
       ]
     }
